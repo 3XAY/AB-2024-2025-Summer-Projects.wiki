@@ -1,0 +1,1 @@
+This Wiki contains detailed information on each goal. The sidebar contains each goal with a list of links below it. The links are references to specific parts of each goal.
