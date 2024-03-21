@@ -9,4 +9,4 @@ Sometimes, you may make code that holds up the entire thread. In those situation
 ***
 
 ### How?
-All you'll have to do is add a simple file into your TeamCode. Then, you just make an object and paste a single line of code and FTC Dashboard should show you your robot's tickrate.
+First, make sure your program has an FtcDashboard and MultipleTelemetry object. Next, add the speedtest object like so, `SpeedTest speedtest = new SpeedTest(FtcDashboard object here, MultipleTelemetry object here);`. Then, open FTC Dashboard and you should be able to see your ticks (all time) your tickrate (all time) (ticks/second) and your tickrate (Last second). You can then use this to see how responsive your robot is and if any specific code is slowing it down.
